@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.db
+secret.key
+.venv/
+venv/
+datasets/*.csv
+datasets/*.txt
+.env.local

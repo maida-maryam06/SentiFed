@@ -1,0 +1,14 @@
+flwr
+torch
+pandas
+numpy
+scikit-learn
+nltk
+cryptography
+fastapi
+uvicorn[standard]
+pydantic
+matplotlib
+plotly
+streamlit
+requests
